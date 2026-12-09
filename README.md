@@ -1,17 +1,78 @@
-# grade_report_app
+# Grade Report App
 
-A new Flutter project.
+A Flutter application designed to display student academic grades and provide a simple, organized grade report interface.
+
+## Features
+
+- Display student grade information.
+- Present academic results in an organized layout.
+- Simple and user-friendly interface.
+- Clean and structured Flutter code.
+- Easy navigation through the application.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+- StatefulWidget
+- Custom Flutter Widgets
+
+## Project Structure
+
+```text
+grade_report_app/
+├── android/
+├── ios/
+├── lib/
+│   └── main.dart
+├── test/
+├── pubspec.yaml
+└── README.md
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code or Android Studio
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd grade_report_app
+```
+
+3. Install dependencies:
+
+```bash
+flutter pub get
+```
+
+4. Run the application:
+
+```bash
+flutter run
+```
+
+## Learning Objectives
+
+- Building user interfaces with Flutter.
+- Working with Dart.
+- Organizing and displaying academic information.
+- Understanding Flutter widgets and layouts.
+- Improving mobile application development skills.
+
+---
+
+**Flutter Task 3 – Grade Report App**
